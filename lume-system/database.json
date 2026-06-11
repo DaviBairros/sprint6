@@ -1,0 +1,129 @@
+{
+  "patients": [
+    {
+      "id": "p1",
+      "nome": "Ana Beatriz de Souza",
+      "dataNascimento": "1994-04-12",
+      "telefone": "(11) 98765-4321",
+      "email": "ana.beatriz@email.com",
+      "cpf": "123.456.789-00",
+      "endereco": "Av. Paulista, 1000, Bloco B, São Paulo - SP",
+      "profissao": "Designer de Produto",
+      "origem": "Indicação direta / Amigo",
+      "criadoEm": "2026-04-29T14:27:32.220Z"
+    },
+    {
+      "id": "p2",
+      "nome": "Carlos Eduardo Mendes",
+      "dataNascimento": "1988-08-25",
+      "telefone": "(21) 99123-4567",
+      "email": "carlos.mendes@email.com",
+      "cpf": "987.654.321-11",
+      "endereco": "Rua Copacabana, 342, Rio de Janeiro - RJ",
+      "profissao": "Engenheiro de Software",
+      "origem": "Instagram",
+      "criadoEm": "2026-05-14T14:27:32.220Z"
+    },
+    {
+      "id": "p3",
+      "nome": "Mariana Costa Pinheiro",
+      "dataNascimento": "2001-11-03",
+      "telefone": "(31) 98877-6655",
+      "email": "mari.pinheiro@email.com",
+      "cpf": "456.789.123-55",
+      "endereco": "Rua da Bahia, 55, Belo Horizonte - MG",
+      "profissao": "Estudante Universitária",
+      "origem": "Pesquisa Google",
+      "criadoEm": "2026-05-24T14:27:32.220Z"
+    },
+    {
+      "id": "p4",
+      "nome": "Roberto Alves Fonseca",
+      "dataNascimento": "1965-01-30",
+      "telefone": "(11) 97722-3344",
+      "email": "roberto@fonseca.me",
+      "cpf": "321.654.987-99",
+      "endereco": "Alameda Santos, 450, Ap 51, São Paulo - SP",
+      "profissao": "Empresário aposentado",
+      "origem": "Indicação Médica",
+      "criadoEm": "2026-03-30T14:27:32.220Z"
+    }
+  ],
+  "events": [
+    {
+      "id": "e1",
+      "pacienteId": "p1",
+      "pacienteNome": "Ana Beatriz de Souza",
+      "titulo": "Sessão Semanal de Terapia",
+      "data": "2026-05-29",
+      "horarioInicio": "14:00",
+      "horarioTermino": "15:00",
+      "criadoEm": "2026-05-29T14:27:32.220Z"
+    },
+    {
+      "id": "e2",
+      "pacienteId": "p2",
+      "pacienteNome": "Carlos Eduardo Mendes",
+      "titulo": "Consulta Inicial / Avaliação",
+      "data": "2026-05-30",
+      "horarioInicio": "10:30",
+      "horarioTermino": "11:30",
+      "criadoEm": "2026-05-29T14:27:32.220Z"
+    },
+    {
+      "id": "e3",
+      "pacienteId": "p3",
+      "pacienteNome": "Mariana Costa Pinheiro",
+      "titulo": "Acompanhamento Fisioterápico",
+      "data": "2026-05-31",
+      "horarioInicio": "16:00",
+      "horarioTermino": "17:00",
+      "criadoEm": "2026-05-29T14:27:32.220Z"
+    },
+    {
+      "id": "e4",
+      "pacienteId": "p1",
+      "pacienteNome": "Ana Beatriz de Souza",
+      "titulo": "Sessão Continuada",
+      "data": "2026-05-22",
+      "horarioInicio": "14:00",
+      "horarioTermino": "15:00",
+      "criadoEm": "2026-05-29T14:27:32.220Z"
+    }
+  ],
+  "evolutions": [
+    {
+      "id": "ev1",
+      "pacienteId": "p1",
+      "titulo": "Sessão 3: Ansiedade e Transição de Carreira",
+      "data": "2026-05-22",
+      "horaInicio": "14:00",
+      "horaFim": "15:00",
+      "descricao": "A paciente relatou melhora significativa em relação aos episódios de insônia relatados na sessão anterior. Trabalhamos focado na ansiedade provocada pelas novas responsabilidades em seu cargo de designer líder. Identificados pensamentos disfuncionais e traçadas metas comportamentais para a próxima semana.",
+      "criadoEm": "2026-05-22T14:27:32.220Z"
+    },
+    {
+      "id": "ev2",
+      "pacienteId": "p1",
+      "titulo": "Sessão 2: Mapeamento de Crenças",
+      "data": "2026-05-15",
+      "horaInicio": "14:00",
+      "horaFim": "15:00",
+      "descricao": "Nesta sessão realizamos o mapeamento inicial de crenças nucleares em relação à Autoeficácia. A paciente demonstrou certa autocrítica elevada. Exercício de diário cognitivo proposto.",
+      "criadoEm": "2026-05-15T14:27:32.220Z"
+    },
+    {
+      "id": "ev3",
+      "pacienteId": "p4",
+      "titulo": "Reavaliação de Dor Lombar",
+      "data": "2026-05-14",
+      "horaInicio": "09:00",
+      "horaFim": "10:00",
+      "descricao": "Paciente apresenta menor queixa álgica na região lombar (escala de dor reduziu de 8 para 3). Realizamos testes de mobilidade articular e alongamento de cadeia posterior. Prescrito exercícios leves para fazer em casa e orientações de postura sentada.",
+      "criadoEm": "2026-05-14T14:27:32.220Z"
+    }
+  ],
+  "settings": {
+    "primaryColor": "indigo"
+  }
+}

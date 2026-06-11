@@ -1,0 +1,52 @@
+datasource db {
+  provider = "sqlite"
+  url      = "file:./dev.db"
+}
+
+generator client {
+  provider = "prisma-client-js"
+}
+
+model Patient {
+  id             String      @id @default(uuid())
+  nome           String
+  dataNascimento String
+  telefone       String?
+  email          String?
+  cpf            String?
+  endereco       String?
+  profissao      String?
+  origem         String      @default("Indicação")
+  criadoEm       DateTime    @default(now())
+  events         Event[]
+  evolutions     Evolution[]
+}
+
+model Event {
+  id             String   @id @default(uuid())
+  pacienteId     String
+  pacienteNome   String
+  titulo         String
+  data           String
+  horarioInicio  String
+  horarioTermino String
+  criadoEm       DateTime @default(now())
+  paciente       Patient  @relation(fields: [pacienteId], references: [id], onDelete: Cascade)
+}
+
+model Evolution {
+  id         String   @id @default(uuid())
+  pacienteId String
+  titulo     String
+  data       String
+  horaInicio String
+  horaFim    String
+  descricao  String
+  criadoEm   DateTime @default(now())
+  paciente   Patient  @relation(fields: [pacienteId], references: [id], onDelete: Cascade)
+}
+
+model Settings {
+  id           Int    @id @default(1)
+  primaryColor String @default("indigo")
+}
